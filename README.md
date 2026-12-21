@@ -3,7 +3,7 @@ title = "About me"
 
 [me]
 name = "Felipe Rodrigues de Santana Freitag"
-age = 23
+age = 24
 location = "Juazeiro do Norte, Ceara, Brazil"
 
 [me.degree]
